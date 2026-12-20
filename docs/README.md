@@ -9,7 +9,3 @@ This game has been superseded by [Das Wahre Schlagerfest](https://richelbilderbe
 ## Screenshots
 
 ![Das Wahre Schlagerfest v1.0](pics/GameDasWahreSchlagerfest_1_0.png)
-
-## Links
-
-- [Source code](https://github.com/richelbilderbeek/DasWahreSchlagerfestVcl)
